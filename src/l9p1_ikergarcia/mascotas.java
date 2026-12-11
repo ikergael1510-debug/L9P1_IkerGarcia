@@ -65,6 +65,6 @@ public class mascotas {
 
    
     public String toString() {
-        return this.n+ " " + this.esp + " " + this.edad + " " + this.peso+""+this.a;
+        return this.n+ "\n" + this.esp + "\n " + this.edad + "\n " + this.peso+"\n"+this.a;
     }
 }
